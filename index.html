@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>全景图播放</title>
+    <link rel="stylesheet" href="./style.css?v=20260630-remove-debug-ui" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three/three.module.js",
+          "three/addons/": "./vendor/three/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main id="viewer" aria-label="全景图播放器">
+      <canvas id="panorama"></canvas>
+
+      <section class="toolbar" aria-label="播放控制">
+        <button id="fullscreen" class="tool-button" type="button" title="全屏播放">
+          <span aria-hidden="true">⛶</span>
+          <span class="button-text">全屏</span>
+        </button>
+      </section>
+
+      <div id="loading" class="status">正在加载全景图...</div>
+      <div id="error" class="status error" hidden>全景图加载失败，请通过本地服务器打开本页面。</div>
+    </main>
+
+    <script type="module" src="./main.js?v=20260630-remove-debug-ui"></script>
+  </body>
+</html>
